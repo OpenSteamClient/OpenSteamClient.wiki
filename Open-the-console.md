@@ -1,0 +1,1 @@
+[Click this](steam://open/console)
